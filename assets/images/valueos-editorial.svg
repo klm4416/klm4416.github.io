@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">ValueOS: Is this price fair?</title>
+  <desc id="desc">왼쪽에 ValueOS 표지 카드, 오른쪽에 Is this price fair? 라는 질문이 적힌 편집 그래픽</desc>
+  <rect width="1600" height="900" fill="#10131a"/>
+  <rect x="84" y="76" width="530" height="748" fill="#e7e3d8"/>
+  <rect x="116" y="108" width="466" height="684" fill="#f7f5ef" stroke="#10131a" stroke-width="4"/>
+  <text x="160" y="186" fill="#e3120b" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">PORTFOLIO / 002</text>
+  <text x="156" y="310" fill="#10131a" font-family="Georgia, serif" font-size="104" font-weight="700">VALUE</text>
+  <text x="156" y="416" fill="#10131a" font-family="Georgia, serif" font-size="104" font-weight="700">OS</text>
+  <path d="M158 480h382" stroke="#10131a" stroke-width="5"/>
+  <text x="160" y="536" fill="#3b424d" font-family="Arial, sans-serif" font-size="24" font-weight="700">INVESTMENT RESEARCH</text>
+  <rect x="158" y="710" width="136" height="48" fill="#1f2e7a"/>
+  <text x="180" y="742" fill="#fff" font-family="Arial, sans-serif" font-size="20" font-weight="700">JUST ASK</text>
+  <g font-family="Georgia, serif" font-size="176" font-weight="700" fill="#f7f5ef">
+    <text x="700" y="324">Is this</text>
+    <text x="700" y="520">price</text>
+    <text x="700" y="716">fair<tspan fill="#e3120b">?</tspan></text>
+  </g>
+  <text x="1512" y="818" text-anchor="end" fill="#697383" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">KLM4416 / FIELD NOTE</text>
+</svg>
